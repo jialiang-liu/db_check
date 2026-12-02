@@ -1,0 +1,24 @@
+{
+  "tables": {
+    "only_in_old_db": [],
+    "only_in_new_db": []
+  },
+  "table_changes": {
+    "skill_action": {
+      "data_changes": {
+        "modified": [
+          {
+            "id": 112400109,
+            "old": [["action_detail_1", 1], ["action_detail_2", 1], ["action_detail_3", 0], ["action_id", 112400109], ["action_type", 1], ["action_value_1", 30.0], ["action_value_2", 30.0], ["action_value_3", 2.4], ["action_value_4", 0.0], ["action_value_5", 0.0], ["action_value_6", 0.0], ["action_value_7", 0.0], ["class_id", 1], ["description", "当存在3名以上的敌人时，对范围内的敌人造成只能以较低防御力类型进行防御的{0}物理伤害"], ["level_up_disp", "物理伤害+{0}"], ["target_area", 1], ["target_assignment", 1], ["target_count", 99], ["target_number", 0], ["target_range", 820], ["target_type", 3]],
+            "new": [["action_detail_1", 1], ["action_detail_2", 1], ["action_detail_3", 0], ["action_id", 112400109], ["action_type", 1], ["action_value_1", 30.0], ["action_value_2", 30.0], ["action_value_3", 2.4], ["action_value_4", 0.0], ["action_value_5", 0.0], ["action_value_6", 0.0], ["action_value_7", 0.0], ["class_id", 1], ["description", "当敌人数量达到3名及以上时，对范围内的敌人造成{0}物理伤害，按目标物理防御力与魔法防御力中较低的一项计算伤害减免。"], ["level_up_disp", "物理伤害+{0}"], ["target_area", 1], ["target_assignment", 1], ["target_count", 99], ["target_number", 0], ["target_range", 820], ["target_type", 3]]
+          },
+          {
+            "id": 112400103,
+            "old": [["action_detail_1", 1], ["action_detail_2", 1], ["action_detail_3", 0], ["action_id", 112400103], ["action_type", 1], ["action_value_1", 30.0], ["action_value_2", 30.0], ["action_value_3", 2.4], ["action_value_4", 0.0], ["action_value_5", 0.0], ["action_value_6", 0.0], ["action_value_7", 0.0], ["class_id", 1], ["description", "对范围内的敌方造成物理伤害，该伤害基于{0}较低一侧的防御力进行计算"], ["level_up_disp", "物理伤害+{0}"], ["target_area", 1], ["target_assignment", 1], ["target_count", 99], ["target_number", 0], ["target_range", 820], ["target_type", 3]],
+            "new": [["action_detail_1", 1], ["action_detail_2", 1], ["action_detail_3", 0], ["action_id", 112400103], ["action_type", 1], ["action_value_1", 30.0], ["action_value_2", 30.0], ["action_value_3", 2.4], ["action_value_4", 0.0], ["action_value_5", 0.0], ["action_value_6", 0.0], ["action_value_7", 0.0], ["class_id", 1], ["description", "对范围内的敌人造成 {0} 物理伤害，按目标物理防御力与魔法防御力中较低的一项计算伤害减免。"], ["level_up_disp", "物理伤害+{0}"], ["target_area", 1], ["target_assignment", 1], ["target_count", 99], ["target_number", 0], ["target_range", 820], ["target_type", 3]]
+          }
+        ]
+      }
+    }
+  }
+}
